@@ -1,0 +1,6 @@
+pandas
+openpyxl
+playwright
+openai
+streamlit
+python-dotenv
